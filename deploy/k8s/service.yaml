@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: testing-api-call-service
+  labels:
+    app.kubernetes.io/name: testing-api-call-service
+spec:
+  type: ClusterIP
+  selector:
+    app.kubernetes.io/name: testing-api-call-service
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
